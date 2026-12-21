@@ -1,5 +1,6 @@
 {
     "name": "mindcraft",
+    "license": "SEE LICENSE IN LICENSE",
     "type": "module",
     "dependencies": {
         "@anthropic-ai/sdk": "^0.17.1",
